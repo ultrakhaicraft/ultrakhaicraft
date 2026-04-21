@@ -9,6 +9,7 @@ I typically prefer to create small and simple project that accomplish a specific
 If you want to reach me, my email is ultrakhaicraft2004@gmail.com
 
 **⚡ Fun fact**
+
 -I likes drawing anime illustration
 
 -My total score in Japanese score in my university is 9
