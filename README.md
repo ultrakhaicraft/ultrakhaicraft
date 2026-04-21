@@ -10,6 +10,8 @@ If you want to reach me, my email is ultrakhaicraft2004@gmail.com
 
 **⚡ Fun fact**
 -I likes drawing anime illustration
+
 -My total score in Japanese score in my university is 9
+
 -I have joined a club that mainly does event for the club, and sometimes for the school
 
