@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Hi, I'm ultrakhaicraft, a software developer based in Vietnam. I will be graduated from my university soon.
+Hi, I'm Phan Quang Khải (or ultrakhaicraft), a software developer based in Vietnam. I will be graduated from my university soon and currently lookin for a software dev job in Vietnam.
 
 **I mainly specialize in C# .NET, but I'm familiar with Java Spring Boot, React and Typescript.**
 
